@@ -26,28 +26,28 @@ CSS wird kontinuierlich als **Living Standard** entwickelt, was bedeutet, dass e
 
 Einige der bedeutendsten Entwicklungen im aktuellen CSS Living Standard umfassen:
 
-- [**CSS Grid Layout**](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout)<br>
+- [**CSS Grid Layout**](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout)<br>
   Ermöglicht flexible und präzise Layout-Strukturen mit Zeilen und Spalten.
 
-- [**CSS Flexbox**](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout)<br>
+- [**CSS Flexbox**](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Flexible_box_layout)<br>
   Optimal für ein dynamisches Layout-Management, besonders bei responsiven Designs.
 
-- [**CSS Custom Properties (Variablen)**](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties)<br>
+- [**CSS Custom Properties (Variablen)**](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascading_variables/Using_custom_properties)<br>
   Einführung von Variablen in CSS, um Wiederverwendbarkeit und Wartbarkeit zu verbessern.
 
-- [**CSS Scroll Snap**](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Scroll_Snap)<br>
+- [**CSS Scroll Snap**](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Scroll_snap)<br>
   Unterstützung für benutzerdefinierte Scroll-Positionen bei interaktiven Anwendungen.
 
-- [**CSS Containment**](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Containment)<br>
+- [**CSS Containment**](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Containment)<br>
   Verbesserung der Performance durch Begrenzung von Stilen auf spezifische DOM-Elemente.
 
-- [**CSS Subgrid**](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout/Subgrid)<br>
+- [**CSS Subgrid**](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout/Subgrid)<br>
   Erweiterung des Grid-Layouts für präzisere Kontrolle von verschachtelten Gitter-Layouts.
 
-- [**CSS Houdini**](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Houdini)<br>
+- [**CSS Houdini**](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Properties_and_values_API/Houdini)<br>
   API zur Anpassung des Styling-Engines, um benutzerdefinierte Styling-Regeln zu implementieren.
 
-Zusätzlich gibt es eine Vielzahl an experimentellen Features, die über [CSS Feature Queries](https://developer.mozilla.org/en-US/docs/Web/CSS/@supports) getestet werden können. Damit können wir prüfen, ob ein bestimmtes CSS-Feature vom Browser unterstützt wird, bevor es angewendet wird.
+Zusätzlich gibt es eine Vielzahl an experimentellen Features, die über [CSS Feature Queries](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@supports) getestet werden können. Damit können wir prüfen, ob ein bestimmtes CSS-Feature vom Browser unterstützt wird, bevor es angewendet wird.
 
 !!! info
     HTML ist mit seinen Attributen und Möglichkeiten schon etwas komplex. Aber CSS ist mit all seinen Regelwerken sehr komplex! Wer CSS gut beherrscht und auf dem aktuellen Stand ist, ist im Berufsleben sehr gefragt. Oder anders: Wenn wir einen wirklich guten CSS-Entwickler für unser Unternehmen suchen, dann sollten wir diesem Entwickler neben einem guten Gehalt auch ein sehr gutes Betriebsklima bieten.
